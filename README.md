@@ -1865,6 +1865,7 @@
 | [Finlight](https://finlight.me) | Realtime financial news with sentiment and article content | `apiKey` | Unknown |
 | [FlowFeed](https://flowfeed.cc) | Real-time macro, forex and crypto news and economic calendar, over MCP | `OAuth` | Unknown |
 | [Free News API](https://freenewsapi.io) | Search and retrieve news articles with full-text search, filters and cursor pagination | `apiKey` | No |
+| [Gazetka](https://news.scan-dish.tech) | Fresh news from 780+ EU, CIS and US sources: search, deduplicated stories with AI summaries, regions and topics; JSON, RSS and MCP | `apiKey` | Yes |
 | [GNews](https://gnews.io/) | Search for news from various sources | `apiKey` | Yes |
 | [GridNews](https://gridnews.io) | Market news, press releases, and sentiment analysis tagged by ticker symbol | `apiKey` | Yes |
 | [HackerNews Node](https://github.com/EdixonAlberto/api-hackernews-node) | Api to get related articles about Node.js in Hacker News | `apiKey` | No |
